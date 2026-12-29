@@ -1,37 +1,59 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Happy Halloween!</title>
-
-  <link rel="shortcut icon" href="favicon.png" type="image/x-icon">
-
-  <!-- boxicon icons -->
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/boxicons@latest/css/boxicons.min.css">
-  <!-- or -->
-  <link rel="stylesheet" href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
-
-  <!-- adding custom css  -->
-  <link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add("js")</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kreed | Fire with good manners</title>
+<meta name="description" content="A Halloween lantern page where a pumpkin catches fire and changes colour as you scroll, with five lanterns to order.">
+<link rel="icon" href="img/green.webp">
+<link rel="stylesheet" href="style.css">
 </head>
-
 <body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#main">Kreed</a>
+  <nav aria-label="Main"><a href="#make">Light it</a><a href="#menu">Lanterns</a><a href="#about">The fire</a><a href="#find">Care</a></nav>
+  <button id="open" type="button"></button>
+</div></header>
+<main id="main">
+<section class="hero" id="hero"><div class="stage">
+<h1><span><i>Fire with</i></span> <span><i>good manners</i></span></h1>
+  <div class="prod"><img src="img/fire.webp" alt="A smiling pumpkin lantern in green flames" width="855" height="904"><img src="img/body.webp" alt="" width="855" height="904"></div>
+  <div class="say"><p>Pumpkin lanterns with cold flames. They glow, they dance, they never burn.</p><a class="btn" href="#menu">See the lanterns</a></div>
+</div></section>
 
-  <!-- for a full understanding of the process please watch till the end! -->
-  <!-- If you want to get full projects and support me 🥰, Please visit (https://www.buymeacoffee.com/coderMj) -->
+<section class="make" id="make"><div class="pin"><div class="wrap two">
+  <div class="show" aria-hidden="true"><div class="lamp"><img class="fire" src="img/fire.webp" alt="" width="855" height="904"><img class="fire" src="img/fireb.webp" alt="" width="855" height="904"><img class="fire" src="img/firev.webp" alt="" width="855" height="904"><img class="body" src="img/body.webp" alt="" width="855" height="904"></div></div>
+  <div><h2>Light it</h2><ol id="steps">
+    <li><h3>Say hello</h3><p>It is shy when it is cold. Give it a second.</p></li>
+    <li><h3>Green comes first</h3><p>That is the colour it wakes up in.</p></li>
+    <li><h3>Then it turns blue</h3><p>Blue is for reading and for late guests.</p></li>
+    <li><h3>Violet, all night</h3><p>Eight hours on one charge. Then it sleeps.</p></li>
+  </ol></div>
+</div></div></section>
 
-  <!-- you can buy this complete coded design from - https://www.buymeacoffee.com/codermj/e/187837 and support me 💝 -->
+<section class="menu" id="menu"><div class="wrap"><h2 class="rise">Lanterns</h2><div id="filter" role="group" aria-label="Filter"></div><ul id="list"></ul></div></section>
 
-  <!-- thank you for watching.... happy coding! :) -->
-
-  <!-- start coding from here -->
-
-  <!-- adding custom js -->
-  <script src="js/script.js"></script>
-
+<section class="about" id="about"><div class="wrap two">
+  <div><h2 class="rise">Cold to the touch</h2><p class="rise">The flame is light on a thin cloth that moves with a small fan. You can put your hand in it. Everybody does.</p><p class="rise">No smoke, no wax, no worried neighbours.</p></div>
+  <div class="pic2 rise"><img src="img/violet.webp" alt="A pumpkin lantern with violet flames" width="662" height="700" loading="lazy"></div>
+</div></section>
+<section class="info" id="find"><div class="wrap two">
+  <div class="pic2 rise"><img src="img/gold.webp" alt="A pumpkin lantern with golden flames" width="662" height="700" loading="lazy"></div>
+  <div><h2 class="rise">Keep it dry</h2><p class="rise">Wipe it with a soft cloth and charge it on a windowsill. It is fine on a porch, but not in the rain.</p><p class="rise"><a class="btn" href="#menu">Choose a colour</a></p></div>
+</div></section>
+</main>
+<footer>
+<p class="word" aria-hidden="true" style="font-size:min(38vw,600px)"><span style="--i:0">K</span><span style="--i:1">r</span><span style="--i:2">e</span><span style="--i:3">e</span><span style="--i:4">d</span></p><div class="wrap foot"><p>Blow twice to turn it off.</p>
+  <p>This is a demo website. Prices and orders are examples.<br>Redesigned by <a href="https://github.com/Anjon771">Anjon</a></p>
+</div></footer>
+<dialog id="cart" aria-labelledby="ct"><h2 id="ct">Your basket</h2><ul id="rows"></ul>
+  <p class="total"><span>Total</span><span id="sum"></span></p>
+  <div class="acts"><button class="btn" id="pay" type="button">Place order</button><button id="shut" type="button">Close</button></div>
+  <p id="done" role="status"></p></dialog>
+<script src="data.js"></script>
+<script src="shop.js"></script>
+<script src="motion.js"></script>
 </body>
-
 </html>

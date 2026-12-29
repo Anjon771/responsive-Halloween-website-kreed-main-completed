@@ -1,14 +1,20 @@
-# Responsive halloween 🎃 website design
-Create a responsive Halloween website using HTML, CSS, and JavaScript by watching this tutorial video on my YouTube channel
+# Kreed
 
-## [▶️ Watch Complete Tutorial on YouTube](https://youtu.be/IGNcDAF5XMg)
-### Learn to Code
+A lantern shop where a pumpkin catches fire and changes colour as you scroll. It works on phones and computers.
 
-Learn how to create a responsive Halloween website using HTML, CSS, and JavaScript from scretch by watching this step by stap tutorial video. Don't forget to Subscribe to my YouTube channel for getting more web development tutorial videos.
+Redesigned by [Anjon](https://github.com/Anjon771).
 
-🎁 Get Design Source Code from [Here](https://www.buymeacoffee.com/the.codermj/e/187837)
+## Run it
 
-Thanks,
-[codermj](https://www.youtube.com/@the.codermj/)
+Open `index.html` in a browser. There is nothing to install.
 
-![design](https://github.com/mjshofy/responsive-Halloween-website-kreed/assets/76812554/9d68c9c2-cd2a-4485-bfe1-57bdb29a9f17)
+## Change it
+
+- Items, prices and text: `data.js`
+- Colours: the `:root` line in `style.css`
+
+This is a demo. Orders are not sent anywhere.
+
+## Source
+
+Based on the original project by Marjan Shofy ([video](https://youtu.be/IGNcDAF5XMg)). The page, styles and scripts were rewritten; the images come from the original.
